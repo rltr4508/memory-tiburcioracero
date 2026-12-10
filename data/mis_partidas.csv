@@ -1,0 +1,8 @@
+id_partida,jugador,fecha,filas,columnas,movimientos,parejas,segundos,dificultad
+M001,Anónimo,2026-12-10 19:43,4,4,21,8,48,MEDIA
+M002,Anónimo,2026-12-10 19:44,4,4,16,8,42,MEDIA
+M003,Anónimo,2026-12-10 19:45,4,4,15,8,31,MEDIA
+M004,Anónimo,2026-12-10 19:45,4,4,12,8,24,MEDIA
+M005,Anónimo,2026-12-10 20:15,2,4,10,4,21,FACIL
+M006,Anónimo,2026-12-10 20:16,2,6,17,6,38,FACIL
+M007,Anónimo,2026-12-10 20:19,6,6,50,18,162,DIFICIL
